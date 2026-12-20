@@ -38,6 +38,7 @@ Disclaimer: Links to Setapp are affiliate links.
 ## Personal knowledge base
 
 - [Obsidian](https://obsidian.md/)
+- [ReMynd](https://remyndai.com/)
 
 ## Screenshots and annotations
 
